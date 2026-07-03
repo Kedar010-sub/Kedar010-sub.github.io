@@ -1,0 +1,150 @@
+.work-section {
+  position: relative;
+  z-index: 2;
+  background-color: var(--backgroundColor);
+  padding: 90px 0 120px;
+}
+
+.work-container {
+  margin: auto;
+}
+
+.work-section h2 {
+  font-size: 70px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.work-section h2 > span {
+  color: var(--accentColor);
+}
+
+.projects-intro {
+  max-width: 720px;
+  margin: 18px 0 50px;
+  color: rgba(234, 229, 236, 0.68);
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.projects-list {
+  border-top: 1px solid rgba(234, 229, 236, 0.2);
+}
+
+.project-item {
+  display: grid;
+  grid-template-columns: 100px minmax(0, 1fr);
+  gap: 24px;
+  padding: 46px 0;
+  border-bottom: 1px solid rgba(234, 229, 236, 0.2);
+}
+
+.project-number {
+  color: rgba(234, 229, 236, 0.28);
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.project-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.project-heading h3 {
+  font-size: 32px;
+  line-height: 1.2;
+  margin: 4px 0 0;
+  font-weight: 500;
+}
+
+.project-category {
+  color: var(--accentColor);
+  margin: 0;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.project-period {
+  color: rgba(234, 229, 236, 0.65);
+  white-space: nowrap;
+}
+
+.project-tools {
+  display: flex;
+  gap: 18px;
+  margin-top: 22px;
+  align-items: baseline;
+}
+
+.project-tools span {
+  color: rgba(234, 229, 236, 0.5);
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.project-tools p {
+  margin: 0;
+  color: rgba(234, 229, 236, 0.82);
+}
+
+.project-points {
+  margin: 24px 0 0;
+  padding-left: 20px;
+  max-width: 1050px;
+  color: rgba(234, 229, 236, 0.74);
+  line-height: 1.65;
+}
+
+.project-points li {
+  margin-bottom: 10px;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 20px;
+  color: var(--accentColor);
+}
+
+@media only screen and (max-width: 900px) {
+  .work-section {
+    padding: 60px 0 80px;
+  }
+
+  .work-section h2 {
+    font-size: 42px;
+  }
+
+  .project-item {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 34px 0;
+  }
+
+  .project-number {
+    font-size: 34px;
+  }
+
+  .project-heading {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .project-heading h3 {
+    font-size: 25px;
+  }
+
+  .project-period {
+    white-space: normal;
+  }
+
+  .project-tools {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+  }
+}
