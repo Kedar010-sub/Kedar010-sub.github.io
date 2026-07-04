@@ -19,6 +19,15 @@ export const LoadingProvider = ({ children }: PropsWithChildren) => {
   const [isLoading, setIsLoading] = useState(true);
   const [loading, setLoading] = useState(0);
 
+  useEffect(() => {
+    const fallback = window.setTimeout(() => {
+      document.body.style.overflowY = "auto";
+      setIsLoading(false);
+    }, 5000);
+
+    return () => window.clearTimeout(fallback);
+  }, []);
+
   const value = {
     isLoading,
     setIsLoading,
